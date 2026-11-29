@@ -17,7 +17,8 @@ This repository holds the firmware releases; the source code will follow once I 
 AI coding tools, working from my designs and direction. I chose every feature and how it looks and feels, reviewed the
 changes, and tested each release on real pucks. The screenshots show the screens as they look on the puck.
 
-If The Puck earns a spot on your table and you'd like to say thanks: [Ko-fi](https://ko-fi.com/chowdekai).
+If The Puck earns a spot on your table and you'd like to say thanks:
+[Buy me a booster pack (ko-fi.com)](https://ko-fi.com/chowdekai)
 
 ## What is it?
 
