@@ -1,5 +1,17 @@
 # The Puck: MTG
 
+## Contents
+
+- [The Story](#the-story)
+- [What is it?](#what-is-it)
+- [Screenshots](#screenshots)
+- [Hardware you need](#hardware-you-need)
+- [Installing The Puck](#installing-the-puck)
+- [Updating](#updating)
+- [Custom icons and menu marks](#custom-icons-and-menu-marks)
+- [Troubleshooting](#troubleshooting)
+- [License and credits](#license-and-credits)
+
 ## The Story
 
 This started out as a personal project to use for pre-release events and double as a gift to my MTG playgroup for
@@ -27,7 +39,7 @@ mechanical knob that sits on the table in front of you. Turn the knob to change 
 counters (poison, energy, experience, radiation) and track commander damage taken/dealt. Gain statuses like Monarch,
 Initiative, or City's Blessing.
 
-### Supported game formats
+### Game formats
 
 | Game Format | Single Puck Mode | Linked Pucks |
 | --- | --- | --- |
@@ -53,14 +65,14 @@ Initiative, or City's Blessing.
   - Minor customizations for icons/menu marks
   - Updates over Wi-Fi or from a nearby puck
 
-## What it looks like
+## Screenshots
 
 | | | |
 |---|---|---|
 | ![1v1 selected](images/format-1v1.png) | ![Commander selected](images/format-commander.png) | ![Two-Headed Giant selected](images/format-2hg.png) |
-| 1v1: 20 life each, on one puck or linked | Commander: 40 life each | Two-Headed Giant: 30 life a team |
+| 1v1: 20 life each | Commander: 40 life each | Two-Headed Giant: 30 life a team |
 | ![1v1 on one puck](images/one-vs-one.png) | ![Your life in a Commander game](images/your-life.png) | ![Two-Headed Giant on one puck](images/twohg-split.png) |
-| 1v1 on one puck, the far half upside down | Commander: your life, with your counters below | Two-Headed Giant on one puck, a half for each team |
+| 1v1 Vs on one puck, you and your opponent split view | Commander: your life, with your counters below | Two-Headed Giant on one puck, a half for each team |
 | ![Counters](images/counters.png) | ![Commander damage](images/commander-damage.png) | ![Add a counter or status](images/add.png) |
 | Counters: poison, energy, experience and radiation | Commander damage, taken and dealt | Add a counter or a status like Monarch or Initiative |
 | ![First-player spinner](images/first-player.png) | ![Dice](images/dice.png) | ![Your profile](images/profile.png) |
@@ -68,7 +80,7 @@ Initiative, or City's Blessing.
 | ![Game settings](images/settings-game.png) | ![Sound and feel](images/settings-sound.png) | ![Display](images/settings-display.png) |
 | Game settings for each format | Sound and feel: sound, volume, vibration | Display: brightness, animations, menu mark |
 
-## The hardware
+## Hardware you need
 
 Note: I have only tested and flashed on one model so far. Details below.
 
@@ -90,7 +102,7 @@ light ring on the side of the device.
 
 I haven't tried any other boards and can't guarantee it'll flash correctly if they are wired differently.
 
-## Flashing the hardware
+## Installing The Puck
 
 You only need to do this once per new device. After that the puck can update itself over Wi-Fi or from another
 updated puck.
@@ -148,7 +160,7 @@ version it had. Your games, names and settings stay put.
 The Puck is in beta until version 1.0. Until then, pucks on different versions may not link, so update every puck at
 the table together.
 
-## Customizing: your own icons and menu marks
+## Custom icons and menu marks
 
 You can swap in your own pictures from a computer.
 
@@ -177,7 +189,7 @@ shows instead. Delete a file to go back to the built-in one.
 
 Found a problem? Please let me know, GitHub issues are welcome!
 
-## Licenses and credits
+## License and credits
 
 The Puck is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards.
 Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
