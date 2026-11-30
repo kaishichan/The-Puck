@@ -171,7 +171,7 @@ You can swap in your own pictures from a computer.
 | Folder | File names | Size | Notes |
 | --- | --- | --- | --- |
 | `marks` | Any name ending `.png` | 48 × 48 | Extra menu marks to pick in Settings. Up to 16, each under 32 KB |
-| `icons` | `1v1.png`, `commander.png`, `2hg.png`, `poison.png` | 128 × 128 | Replace the format icons and the poison icon. Drawn in their own colors; under 128 KB |
+| `icons` | `1v1.png`, `commander.png`, `2hg.png`, `poison.png` | 128 × 128 | Replace the format icons and the poison icon. A one-color icon is tinted like the built-in one; a multi-color icon keeps its colors. Under 128 KB |
 
 PNG only, and a transparent background looks best. A file that breaks the rules is ignored and the built-in one
 shows instead. Delete a file to go back to the built-in one.
